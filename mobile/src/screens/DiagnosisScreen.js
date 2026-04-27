@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
@@ -7,7 +7,11 @@ import {
   Image,
   TouchableOpacity,
   Alert,
+  TextInput,
+  ActivityIndicator,
 } from 'react-native';
+
+import { diagnosisDb, initDatabase } from '../storage/database';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRoute, useNavigation } from '@react-navigation/native';
 import Icon from 'react-native-vector-icons/MaterialIcons';
@@ -17,8 +21,36 @@ const DiagnosisScreen = () => {
   const navigation = useNavigation();
   const [showAllPredictions, setShowAllPredictions] = useState(false);
   const [showPesticideDetails, setShowPesticideDetails] = useState(false);
+  const [notes, setNotes] = useState('');
+  const [saving, setSaving] = useState(false);
 
   const { diagnosis, imageUri } = route.params || {};
+
+  useEffect(() => {
+    initStorage();
+    loadExistingNotes();
+  }, []);
+
+  const initStorage = async () => {
+    try {
+      await initDatabase();
+    } catch (error) {
+      console.log('Database init error:', error);
+    }
+  };
+
+  const loadExistingNotes = async () => {
+    if (diagnosis?.diagnosis_id) {
+      try {
+        const existing = await diagnosisDb.getById(diagnosis.diagnosis_id);
+        if (existing?.notes) {
+          setNotes(existing.notes);
+        }
+      } catch (error) {
+        console.log('Load notes error:', error);
+      }
+    }
+  };
   
   if (!diagnosis) {
     return (
@@ -62,8 +94,36 @@ const DiagnosisScreen = () => {
     navigation.navigate('PesticideDetail', { pesticide });
   };
 
-  const handleSaveNotes = (notes) => {
-    Alert.alert('提示', '备注已保存');
+  const handleSaveNotes = async () => {
+    if (saving) return;
+
+    setSaving(true);
+    try {
+      const diagnosisId = diagnosis?.diagnosis_id;
+      
+      if (!diagnosisId) {
+        Alert.alert('保存失败', '诊断ID不存在，无法保存备注');
+        return;
+      }
+
+      const success = await diagnosisDb.update(diagnosisId, {
+        notes: notes.trim() || null,
+      });
+
+      if (success) {
+        Alert.alert('保存成功', '备注已保存');
+      } else {
+        Alert.alert('保存失败', '找不到对应的诊断记录');
+      }
+    } catch (error) {
+      console.log('Save notes error:', error);
+      Alert.alert(
+        '保存失败',
+        error.message || '保存备注时出错，请稍后重试'
+      );
+    } finally {
+      setSaving(false);
+    }
   };
 
   return (
@@ -343,6 +403,46 @@ const DiagnosisScreen = () => {
               )}
             </View>
           )}
+
+          <View style={styles.notesCard}>
+            <View style={styles.notesHeader}>
+              <Icon name="note-add" size={20} color="#4CAF50" />
+              <Text style={styles.sectionTitle}>备注</Text>
+            </View>
+            
+            <TextInput
+              style={styles.notesInput}
+              placeholder="请输入备注内容..."
+              placeholderTextColor="#9E9E9E"
+              value={notes}
+              onChangeText={setNotes}
+              multiline={true}
+              numberOfLines={4}
+              textAlignVertical="top"
+              editable={!saving}
+            />
+            
+            <TouchableOpacity
+              style={[
+                styles.saveButton,
+                saving && styles.saveButtonDisabled
+              ]}
+              onPress={handleSaveNotes}
+              disabled={saving}
+            >
+              {saving ? (
+                <>
+                  <ActivityIndicator size="small" color="#fff" />
+                  <Text style={styles.saveButtonText}>保存中...</Text>
+                </>
+              ) : (
+                <>
+                  <Icon name="save" size={20} color="#fff" />
+                  <Text style={styles.saveButtonText}>保存备注</Text>
+                </>
+              )}
+            </TouchableOpacity>
+          </View>
 
           <View style={styles.disclaimerCard}>
             <Icon name="info-outline" size={18} color="#757575" />
@@ -727,6 +827,52 @@ const styles = StyleSheet.create({
     fontSize: 13,
     color: '#757575',
     lineHeight: 18,
+  },
+  notesCard: {
+    backgroundColor: '#fff',
+    borderRadius: 16,
+    padding: 20,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 8,
+    elevation: 3,
+    gap: 12,
+  },
+  notesHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    marginBottom: 4,
+  },
+  notesInput: {
+    height: 100,
+    borderWidth: 1,
+    borderColor: '#E0E0E0',
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 14,
+    color: '#212121',
+    backgroundColor: '#FAFAFA',
+    textAlignVertical: 'top',
+  },
+  saveButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 14,
+    borderRadius: 12,
+    backgroundColor: '#4CAF50',
+    gap: 8,
+  },
+  saveButtonDisabled: {
+    backgroundColor: '#A5D6A7',
+  },
+  saveButtonText: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#fff',
   },
   disclaimerCard: {
     flexDirection: 'row',
