@@ -1,0 +1,182 @@
+[
+    {
+        "name": "代森锰锌",
+        "brand": "多种品牌",
+        "active_ingredient": "代森锰锌 80%",
+        "concentration": "80%可湿性粉剂",
+        "category": "保护性杀菌剂",
+        "target_diseases": [
+            "早疫病", "晚疫病", "叶斑病", "炭疽病", "霜霉病", "黑星病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "800-1000倍液",
+        "safety_interval": "15天",
+        "precautions": [
+            "不能与铜制剂及碱性农药混用",
+            "作物收获前15天停止使用",
+            "对鱼类有毒，避免污染水源"
+        ]
+    },
+    {
+        "name": "多菌灵",
+        "brand": "多种品牌",
+        "active_ingredient": "多菌灵 50%",
+        "concentration": "50%可湿性粉剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "枯萎病", "炭疽病", "叶斑病", "白粉病", "纹枯病", "菌核病"
+        ],
+        "usage_method": "叶面喷雾、土壤处理、种子处理",
+        "dosage": "500-800倍液",
+        "safety_interval": "15天",
+        "precautions": [
+            "不能与强碱性农药混用",
+            "长期使用可能产生抗药性",
+            "避免在花期使用"
+        ]
+    },
+    {
+        "name": "甲基托布津（甲基硫菌灵）",
+        "brand": "日本曹达",
+        "active_ingredient": "甲基硫菌灵 70%",
+        "concentration": "70%可湿性粉剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "白粉病", "炭疽病", "叶斑病", "黑星病", "轮纹病", "褐斑病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "1000-1200倍液",
+        "safety_interval": "14天",
+        "precautions": [
+            "不能与铜制剂混用",
+            "可与大多数杀虫剂、杀螨剂混用",
+            "连续使用易产生抗药性"
+        ]
+    },
+    {
+        "name": "百菌清",
+        "brand": "先正达",
+        "active_ingredient": "百菌清 75%",
+        "concentration": "75%可湿性粉剂",
+        "category": "保护性杀菌剂",
+        "target_diseases": [
+            "霜霉病", "疫病", "炭疽病", "叶斑病", "黑星病", "锈病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "600-800倍液",
+        "safety_interval": "7天",
+        "precautions": [
+            "对鱼类毒性大，禁止污染水源",
+            "不能与强碱性农药混用",
+            "梨、柿、梅等作物敏感"
+        ]
+    },
+    {
+        "name": "嘧霉胺",
+        "brand": "拜耳",
+        "active_ingredient": "嘧霉胺 40%",
+        "concentration": "40%悬浮剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "灰霉病", "菌核病"
+        ],
+        "usage_method": "叶面喷雾、烟雾剂",
+        "dosage": "1000-1500倍液",
+        "safety_interval": "3天",
+        "precautions": [
+            "花期使用安全",
+            "不能与强碱性农药混用",
+            "蚕豆、樱桃等作物敏感"
+        ]
+    },
+    {
+        "name": "苯醚甲环唑",
+        "brand": "先正达",
+        "active_ingredient": "苯醚甲环唑 10%",
+        "concentration": "10%水分散粒剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "白粉病", "锈病", "叶斑病", "炭疽病", "黑星病", "纹枯病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "2000-3000倍液",
+        "safety_interval": "7天",
+        "precautions": [
+            "避免与铜制剂混用",
+            "作物苗期慎用",
+            "建议与其他杀菌剂轮换使用"
+        ]
+    },
+    {
+        "name": "戊唑醇",
+        "brand": "拜耳",
+        "active_ingredient": "戊唑醇 43%",
+        "concentration": "43%悬浮剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "白粉病", "锈病", "纹枯病", "赤霉病", "黑穗病", "叶斑病"
+        ],
+        "usage_method": "叶面喷雾、种子处理",
+        "dosage": "3000-4000倍液",
+        "safety_interval": "21天",
+        "precautions": [
+            "高剂量可能抑制作物生长",
+            "不能与强碱性农药混用",
+            "建议轮换使用"
+        ]
+    },
+    {
+        "name": "啶酰菌胺",
+        "brand": "巴斯夫",
+        "active_ingredient": "啶酰菌胺 50%",
+        "concentration": "50%水分散粒剂",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "灰霉病", "白粉病", "菌核病", "叶斑病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "1500-2000倍液",
+        "safety_interval": "3天",
+        "precautions": [
+            "花期使用安全",
+            "与多菌灵等无交互抗性",
+            "建议轮换使用"
+        ]
+    },
+    {
+        "name": "吡唑醚菌酯",
+        "brand": "巴斯夫",
+        "active_ingredient": "吡唑醚菌酯 25%",
+        "concentration": "25%乳油",
+        "category": "保护性兼治疗性杀菌剂",
+        "target_diseases": [
+            "白粉病", "霜霉病", "炭疽病", "叶斑病", "锈病", "疫病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "1500-2000倍液",
+        "safety_interval": "3天",
+        "precautions": [
+            "具有植物保健作用",
+            "不能与强碱性农药混用",
+            "建议轮换使用"
+        ]
+    },
+    {
+        "name": "氟硅唑",
+        "brand": "杜邦",
+        "active_ingredient": "氟硅唑 40%",
+        "concentration": "40%乳油",
+        "category": "内吸性杀菌剂",
+        "target_diseases": [
+            "白粉病", "锈病", "黑星病", "叶斑病", "炭疽病"
+        ],
+        "usage_method": "叶面喷雾",
+        "dosage": "8000-10000倍液",
+        "safety_interval": "7天",
+        "precautions": [
+            "高活性，注意使用剂量",
+            "作物敏感时期慎用",
+            "建议轮换使用"
+        ]
+    }
+]

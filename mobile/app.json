@@ -1,0 +1,44 @@
+{
+  "name": "ChongziPestDetection",
+  "displayName": "Chongzi Pest Detection",
+  "expo": {
+    "name": "ChongziPestDetection",
+    "slug": "ChongziPestDetection",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chongzi.pestdetection",
+      "infoPlist": {
+        "NSCameraUsageDescription": "需要访问相机来拍摄植物病虫害照片",
+        "NSPhotoLibraryUsageDescription": "需要访问相册来选择植物病虫害照片",
+        "NSLocationWhenInUseUsageDescription": "需要访问位置来匹配区域病虫害数据库",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "需要访问位置来匹配区域病虫害数据库"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.chongzi.pestdetection",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
