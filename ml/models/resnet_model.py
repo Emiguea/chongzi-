@@ -57,7 +57,7 @@ class PestDetectionModel:
         if not self.model_path.exists():
             raise FileNotFoundError(f'Model file not found: {self.model_path}')
         
-        checkpoint = torch.load(self.model_path, map_location=self.device, weights_only=False)
+        checkpoint = torch.load(self.model_path, map_location=self.device, weights_only=True)
         
         if 'state_dict' in checkpoint:
             self.model.load_state_dict(checkpoint['state_dict'])

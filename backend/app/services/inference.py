@@ -34,7 +34,7 @@ class ModelInferenceService:
             self._model = self._build_resnet_model(num_classes)
             
             if os.path.exists(model_path):
-                checkpoint = torch.load(model_path, map_location=self._device, weights_only=False)
+                checkpoint = torch.load(model_path, map_location=self._device, weights_only=True)
                 if 'state_dict' in checkpoint:
                     self._model.load_state_dict(checkpoint['state_dict'])
                 else:
