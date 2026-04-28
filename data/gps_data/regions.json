@@ -1,0 +1,107 @@
+[
+    {
+        "name": "东北地区",
+        "province": "黑龙江,吉林,辽宁",
+        "city": "",
+        "district": "",
+        "latitude_min": 38.0,
+        "latitude_max": 54.0,
+        "longitude_min": 118.0,
+        "longitude_max": 135.0,
+        "common_diseases": [
+            "玉米大斑病", "玉米小斑病", "水稻稻瘟病", "大豆灰斑病", "马铃薯晚疫病"
+        ],
+        "climate_zone": "温带季风气候",
+        "soil_type": "黑土,黑钙土"
+    },
+    {
+        "name": "华北地区",
+        "province": "北京,天津,河北,山西,内蒙古",
+        "city": "",
+        "district": "",
+        "latitude_min": 34.0,
+        "latitude_max": 42.0,
+        "longitude_min": 110.0,
+        "longitude_max": 120.0,
+        "common_diseases": [
+            "小麦条锈病", "小麦白粉病", "玉米粗缩病", "苹果腐烂病", "番茄早疫病"
+        ],
+        "climate_zone": "温带大陆性季风气候",
+        "soil_type": "褐土,潮土"
+    },
+    {
+        "name": "华东地区",
+        "province": "上海,江苏,浙江,安徽,福建,江西,山东",
+        "city": "",
+        "district": "",
+        "latitude_min": 24.0,
+        "latitude_max": 38.0,
+        "longitude_min": 116.0,
+        "longitude_max": 123.0,
+        "common_diseases": [
+            "水稻纹枯病", "水稻稻曲病", "小麦赤霉病", "油菜菌核病", "柑橘黄龙病"
+        ],
+        "climate_zone": "亚热带季风气候",
+        "soil_type": "红壤,黄壤,水稻土"
+    },
+    {
+        "name": "华中地区",
+        "province": "河南,湖北,湖南",
+        "city": "",
+        "district": "",
+        "latitude_min": 24.0,
+        "latitude_max": 35.0,
+        "longitude_min": 108.0,
+        "longitude_max": 114.0,
+        "common_diseases": [
+            "水稻稻瘟病", "棉花枯萎病", "油菜菌核病", "茶炭疽病", "烟草黑胫病"
+        ],
+        "climate_zone": "亚热带季风气候",
+        "soil_type": "红壤,黄棕壤,水稻土"
+    },
+    {
+        "name": "华南地区",
+        "province": "广东,广西,海南,香港,澳门",
+        "city": "",
+        "district": "",
+        "latitude_min": 18.0,
+        "latitude_max": 26.0,
+        "longitude_min": 108.0,
+        "longitude_max": 117.0,
+        "common_diseases": [
+            "香蕉枯萎病", "柑橘溃疡病", "荔枝霜疫霉病", "芒果炭疽病", "水稻细菌性条斑病"
+        ],
+        "climate_zone": "热带,亚热带季风气候",
+        "soil_type": "砖红壤,赤红壤"
+    },
+    {
+        "name": "西南地区",
+        "province": "四川,贵州,云南,重庆,西藏",
+        "city": "",
+        "district": "",
+        "latitude_min": 21.0,
+        "latitude_max": 34.0,
+        "longitude_min": 97.0,
+        "longitude_max": 110.0,
+        "common_diseases": [
+            "马铃薯晚疫病", "烟草赤星病", "玉米纹枯病", "小麦锈病", "水稻稻瘟病"
+        ],
+        "climate_zone": "亚热带高原季风气候",
+        "soil_type": "紫色土,红壤,黄壤"
+    },
+    {
+        "name": "西北地区",
+        "province": "陕西,甘肃,青海,宁夏,新疆",
+        "city": "",
+        "district": "",
+        "latitude_min": 32.0,
+        "latitude_max": 49.0,
+        "longitude_min": 73.0,
+        "longitude_max": 109.0,
+        "common_diseases": [
+            "小麦条锈病", "玉米丝黑穗病", "棉花黄萎病", "葡萄霜霉病", "苹果褐斑病"
+        ],
+        "climate_zone": "温带大陆性气候",
+        "soil_type": "绿洲土,灌淤土,漠土"
+    }
+]
